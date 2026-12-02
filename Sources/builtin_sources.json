@@ -1,0 +1,4979 @@
+[
+ {
+  "id": "app0000",
+  "name": "CCTV1综合",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv1",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0001",
+  "name": "CCTV2财经",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv2",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0002",
+  "name": "CCTV3综艺",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv3",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0003",
+  "name": "CCTV4中文国际",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv4",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0004",
+  "name": "CCTV5体育",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv5",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0005",
+  "name": "CCTV6电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv6",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0006",
+  "name": "CCTV7国防军事",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv7",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0007",
+  "name": "CCTV8电视剧",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv8",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0008",
+  "name": "CCTV9中文纪录",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv9",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0009",
+  "name": "CCTV10科教",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv10",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0010",
+  "name": "CCTV11戏曲",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv11",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0011",
+  "name": "CCTV12社会与法",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv12",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0012",
+  "name": "CCTV13新闻",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv13",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0013",
+  "name": "CCTV14少儿",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv14",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0014",
+  "name": "CCTV15音乐",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv15",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0015",
+  "name": "CCTV16奥林匹克",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv16",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0016",
+  "name": "CCTV17农业农村",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv17",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0017",
+  "name": "CCTV5+体育赛事",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv5p",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0018",
+  "name": "CCTV4国际美洲",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv4a",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0019",
+  "name": "CCTV4国际欧洲",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv4o",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0020",
+  "name": "CCTV兵器科技",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-bqkj",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0021",
+  "name": "CCTV第1剧场",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-dyjc",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0022",
+  "name": "CCTV电视指南",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-dszl",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0023",
+  "name": "CCTV风云剧场",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-fyjc",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0024",
+  "name": "CCTV风云音乐",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-fyyy",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0025",
+  "name": "CCTV风云足球",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-fyzq",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0026",
+  "name": "CCTV高尔夫网球",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-gw",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0027",
+  "name": "CCTV怀旧剧场",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-hjzc",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0028",
+  "name": "CCTV女性时尚",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-nxss",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0029",
+  "name": "CCTV世界地理",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-sjdl",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0030",
+  "name": "CCTV台球",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-tq",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0031",
+  "name": "CCTV卫生健康",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-wsjk",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0032",
+  "name": "CCTV文化精品",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-whjp",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0033",
+  "name": "CCTV发现之旅",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-fxzl",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0034",
+  "name": "CCTV老故事",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-lgs",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0035",
+  "name": "CCTV中学生",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv-zxs",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0036",
+  "name": "CETV1",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cetv1",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0037",
+  "name": "CETV2",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cetv2",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0038",
+  "name": "CETV3",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cetv3",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0039",
+  "name": "CETV4",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cetv4",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0040",
+  "name": "CGTN",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0041",
+  "name": "CGTN纪录",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn-jl",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0042",
+  "name": "CGTN阿拉伯语",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn-a",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0043",
+  "name": "CGTN俄语",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn-r",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0044",
+  "name": "CGTN法语",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn-f",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0045",
+  "name": "CGTN西班牙语",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cgtn-e",
+  "group": "央视",
+  "origin": "app"
+ },
+ {
+  "id": "app0046",
+  "name": "凤凰中文",
+  "url": "http://live1.aesq.top:96/xhch/fhtv.php?id=fhzw",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0047",
+  "name": "凤凰资讯",
+  "url": "http://live1.aesq.top:96/xhch/fhtv.php?id=fhzx",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0048",
+  "name": "凤凰香港",
+  "url": "http://live1.aesq.top:96/xhch/fhtv.php?id=fhhk",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0049",
+  "name": "湖南卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hunws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0050",
+  "name": "浙江卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=zjws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0051",
+  "name": "江苏卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=jsws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0052",
+  "name": "东方卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=dfws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0053",
+  "name": "北京卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=bjws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0054",
+  "name": "广东卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gdws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0055",
+  "name": "深圳卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=szws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0056",
+  "name": "天津卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=tjws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0057",
+  "name": "黑龙江卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hljws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0058",
+  "name": "山东卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sdws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0059",
+  "name": "安徽卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ahws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0060",
+  "name": "东南卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=dnws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0061",
+  "name": "湖北卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hubws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0062",
+  "name": "河北卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hbws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0063",
+  "name": "辽宁卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=lnws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0064",
+  "name": "四川卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=scws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0065",
+  "name": "重庆卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cqws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0066",
+  "name": "云南卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ynws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0067",
+  "name": "贵州卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gzws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0068",
+  "name": "江西卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=jxws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0069",
+  "name": "河南卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hnws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0070",
+  "name": "海南卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hinws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0071",
+  "name": "吉林卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=jlws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0072",
+  "name": "广西卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gxws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0073",
+  "name": "陕西卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sxws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0074",
+  "name": "山西卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sxiws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0075",
+  "name": "青海卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=qhws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0076",
+  "name": "宁夏卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=nxws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0077",
+  "name": "甘肃卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gsws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0078",
+  "name": "新疆卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=xjws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0079",
+  "name": "内蒙古卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=nmgws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0080",
+  "name": "西藏卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=xzws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0081",
+  "name": "大湾区卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=nfws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0082",
+  "name": "兵团卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=btws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0083",
+  "name": "海峡卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hxws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0084",
+  "name": "厦门卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=xmws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0085",
+  "name": "农林卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=nlws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0086",
+  "name": "三沙卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ssws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0087",
+  "name": "康巴卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=kbws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0088",
+  "name": "安多卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=adws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0089",
+  "name": "延边卫视",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ybws",
+  "group": "卫视",
+  "origin": "app"
+ },
+ {
+  "id": "app0090",
+  "name": "CCTV4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0091",
+  "name": "CCTV8K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv8k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0092",
+  "name": "CCTV164K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cctv164k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0093",
+  "name": "北京卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=bjws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0094",
+  "name": "东方卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=dfws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0095",
+  "name": "广东卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gdws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0096",
+  "name": "湖南卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hunws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0097",
+  "name": "江苏卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=jsws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0098",
+  "name": "山东卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sdws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0099",
+  "name": "深圳卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=szws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0100",
+  "name": "四川卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=scws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0101",
+  "name": "浙江卫视4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=zjws4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0102",
+  "name": "欢笑剧场4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=hxjc4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0103",
+  "name": "广东4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=gd4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0104",
+  "name": "河北4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=heb4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0105",
+  "name": "苏州4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sz4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0106",
+  "name": "爱上4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=as4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0107",
+  "name": "纯享4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cx4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0108",
+  "name": "咪咕4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=mg4k",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0109",
+  "name": "咪视界4K",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=msj4K",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0110",
+  "name": "CHC动作电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=chcdz",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0111",
+  "name": "CHC家庭影院",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=chcjt",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0112",
+  "name": "CHC影迷电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=chcymdy",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0113",
+  "name": "重温经典",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=cwjd",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0114",
+  "name": "1905国内电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=1905-1",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0115",
+  "name": "1905国外电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=1905-2",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0116",
+  "name": "峨眉电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=emdy",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0117",
+  "name": "邵氏电影",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ssdy",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0118",
+  "name": "邵氏动作",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ssdz",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0119",
+  "name": "邵氏武侠",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=sswx",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0120",
+  "name": "邵氏喜剧",
+  "url": "http://live1.aesq.top:96/xhch/tvch.php?id=ssxj",
+  "group": "4K影视",
+  "origin": "app"
+ },
+ {
+  "id": "app0121",
+  "name": "凤凰中文",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=fhzw",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0122",
+  "name": "凤凰资讯",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=fhzx",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0123",
+  "name": "凤凰香港",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=fhhk",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0124",
+  "name": "TVB翡翠",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-fc",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0125",
+  "name": "TVB明珠",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-pear",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0126",
+  "name": "TVBPLUS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-j2",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0127",
+  "name": "TVB赛马",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hkc18",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0128",
+  "name": "TVB星河",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-xinghe-y",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0129",
+  "name": "TVB无线新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-news",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0130",
+  "name": "TVB娱乐新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-ylxw",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0131",
+  "name": "NOW新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-news",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0132",
+  "name": "HOY76",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hoy76",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0133",
+  "name": "HOY77",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hoy77",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0134",
+  "name": "HOY78",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hoy78",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0135",
+  "name": "RHK31",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=rhk31",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0136",
+  "name": "RHK32",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=rhk32",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0137",
+  "name": "VIUTV",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=viutv",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0138",
+  "name": "VIUTV6",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=viutv6",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0139",
+  "name": "VIUTV剧集",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=viutv-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0140",
+  "name": "TVB1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb1",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0141",
+  "name": "TVBE",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbe",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0142",
+  "name": "TVBJ1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbj1",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0143",
+  "name": "TVB生活",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-life",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0144",
+  "name": "TVB体育",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-sports",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0145",
+  "name": "TVB翡翠剧集",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0146",
+  "name": "TVB黄金翡翠",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=golden-jade",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0147",
+  "name": "TVB黄金华剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-chinese-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0148",
+  "name": "TVB千禧经典",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-classic",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0149",
+  "name": "TVB华语剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-chinese-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0150",
+  "name": "TVB明珠剧集",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-pear-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0151",
+  "name": "TVB亚洲剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-asia-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0152",
+  "name": "TVB武侠",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-gongfu-y",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0153",
+  "name": "TVB奖门人",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-jmr",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0154",
+  "name": "TVB金曲",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-jq",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0155",
+  "name": "TVB综艺",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-zy",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0156",
+  "name": "TVB煲剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-bj",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0157",
+  "name": "TVB话当年",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-hdn",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0158",
+  "name": "TVB剧场",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-jc",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0159",
+  "name": "TVB少儿",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-kids",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0160",
+  "name": "TVB识食",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-ss",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0161",
+  "name": "TVB识叹",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-st",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0162",
+  "name": "TVB戏曲",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-xiqu",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0163",
+  "name": "TVB粤语片",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvb-yueyu",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0164",
+  "name": "NOW财经",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-finance",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0165",
+  "name": "NOW华剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-chinese-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0166",
+  "name": "NOW剧集",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-drama",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0167",
+  "name": "NOW直播",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-live",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0168",
+  "name": "NOW爆谷",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-baogu-y",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0169",
+  "name": "NOW星影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=now-superstars-y",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0170",
+  "name": "美亚电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=meiah-movies-y",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0171",
+  "name": "天映经典",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cccm",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0172",
+  "name": "天映电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cccm-movie",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0173",
+  "name": "中国电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=china-movie",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0174",
+  "name": "FGM电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=fgm-movie",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0175",
+  "name": "POPC",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=popc",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0176",
+  "name": "THRILL",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=thrill",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0177",
+  "name": "八度空间",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=bdkj",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0178",
+  "name": "华艺中文",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hyzw",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0179",
+  "name": "创世电视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cstv",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0180",
+  "name": "澳视澳门",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=asam",
+  "group": "港澳",
+  "origin": "app"
+ },
+ {
+  "id": "app0181",
+  "name": "TVBS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0182",
+  "name": "TVBS新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0183",
+  "name": "中天新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cti-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0184",
+  "name": "寰宇新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=global-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0185",
+  "name": "寰宇新闻台湾",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=global-news-tw",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0186",
+  "name": "东森新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ebc-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0187",
+  "name": "华视新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cts-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0188",
+  "name": "中视新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ctv-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0189",
+  "name": "三立新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=settv-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0190",
+  "name": "非凡新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=unique-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0191",
+  "name": "民视新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0192",
+  "name": "台视新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ttv-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0193",
+  "name": "年代新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=era-news",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0194",
+  "name": "镜新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=mnews",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0195",
+  "name": "壹新闻",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=nexttv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0196",
+  "name": "中视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ctv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0197",
+  "name": "民视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0198",
+  "name": "华视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cts",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0199",
+  "name": "公视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=pts",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0200",
+  "name": "台视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ttv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0201",
+  "name": "TVBS精彩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs-jc",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0202",
+  "name": "TVBS台剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs-tj",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0203",
+  "name": "TVBS欢乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs-huanle",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0204",
+  "name": "TVBS亚洲",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvbs-asia",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0205",
+  "name": "中视精彩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ctv-jc",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0206",
+  "name": "中天娱乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cti-yule",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0207",
+  "name": "中天综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cti-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0208",
+  "name": "台视综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ttv-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0209",
+  "name": "台视财经",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ttv-finance",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0210",
+  "name": "东森电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ebc-movie",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0211",
+  "name": "东森洋片",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ebc-emovie",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0212",
+  "name": "东森综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ebc-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0213",
+  "name": "民视影剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0214",
+  "name": "民视综艺",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-reality",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0215",
+  "name": "民视第1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-first",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0216",
+  "name": "民视台湾",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-tw",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0217",
+  "name": "民视旅游",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ftv-travel",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0218",
+  "name": "三立INEWS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=settv-inews",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0219",
+  "name": "三立综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=settv-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0220",
+  "name": "三立台湾",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=settv-taiwan",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0221",
+  "name": "八大第1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-first",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0222",
+  "name": "八大精彩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-jc",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0223",
+  "name": "八大娱乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-yule",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0224",
+  "name": "八大综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0225",
+  "name": "八大综艺",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-reality",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0226",
+  "name": "八大戏剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=gtv-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0227",
+  "name": "纬来体育",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-sport",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0228",
+  "name": "纬来戏剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0229",
+  "name": "纬来娱乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-yule",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0230",
+  "name": "纬来电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-movie",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0231",
+  "name": "纬来精彩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-jc",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0232",
+  "name": "纬来综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=videoland-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0233",
+  "name": "靖天电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtdy",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0234",
+  "name": "靖天国际",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtgj",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0235",
+  "name": "靖天映画",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtyh",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0236",
+  "name": "靖天娱乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtyl",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0237",
+  "name": "靖天资讯",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtzx",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0238",
+  "name": "靖天综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jtzh",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0239",
+  "name": "靖洋戏剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jyxj",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0240",
+  "name": "壹电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=nexttv-movie",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0241",
+  "name": "龙祥时代",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=lstime",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0242",
+  "name": "龙华经典",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-classic",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0243",
+  "name": "龙华卡通",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-kt",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0244",
+  "name": "龙华偶像",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-idol",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0245",
+  "name": "龙华日韩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-rihan",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0246",
+  "name": "龙华戏剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0247",
+  "name": "龙华电影",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-movies",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0248",
+  "name": "龙华洋片",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ltv-ie",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0249",
+  "name": "动物星球",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=animal-planet",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0250",
+  "name": "美食星球",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=food-planet",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0251",
+  "name": "亚洲旅游",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=asia-travel",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0252",
+  "name": "国家地理",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=natgeo",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0253",
+  "name": "韩国娱乐",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=kmtv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0254",
+  "name": "客家电视",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hakkatv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0255",
+  "name": "原住民",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ymtv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0256",
+  "name": "非凡商业",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=unique-business",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0257",
+  "name": "年代MUCH",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=era-much",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0258",
+  "name": "ELTA日韩",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-rihua",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0259",
+  "name": "ELTA体育1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-sport1",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0260",
+  "name": "ELTA体育2",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-sport2",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0261",
+  "name": "ELTA体育3",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-sport3",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0262",
+  "name": "ELTA体育4",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-sport4",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0263",
+  "name": "ELTA影剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0264",
+  "name": "ELTA综合",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=elta-metro",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0265",
+  "name": "EYE旅游",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=eyetv-travel",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0266",
+  "name": "EYE戏剧",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=eyetv-drama",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0267",
+  "name": "MOMO亲子",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=momo-kids",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0268",
+  "name": "金光布袋戏",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=jgbdx",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0269",
+  "name": "综艺大赢家",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=zydyj",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0270",
+  "name": "娱乐百分百",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=ylbfb",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0271",
+  "name": "梦工场动漫",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=dreamworks",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0272",
+  "name": "DUCKTV儿童卡通",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=duchtv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0273",
+  "name": "车迷TV",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=car-tv",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0274",
+  "name": "博斯高球1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=bose-gq1",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0275",
+  "name": "猪哥亮歌厅秀",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=zglgt",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0276",
+  "name": "AIJAZEERA",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=aljazeera",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0277",
+  "name": "BBCNEWS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=bbc-news",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0278",
+  "name": "EURONEWS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=euro-news",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0279",
+  "name": "FRANCE24",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=france24",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0280",
+  "name": "SKYNEWS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=skynews",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0281",
+  "name": "AXN",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=axn",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0282",
+  "name": "ARIRANG",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=arirang",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0283",
+  "name": "ASTROIQIYI",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=astro-iqy",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0284",
+  "name": "BBCCBEEBIES",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=bbc-cbeebies",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0285",
+  "name": "CATCHPLAY",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=catch-play",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0286",
+  "name": "CINEMAX",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cinemax",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0287",
+  "name": "CLASSICAL",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=classical",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0288",
+  "name": "CMUSIC",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cmusic",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0289",
+  "name": "CNEX",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=cnex",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0290",
+  "name": "DAVINCI",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=davinci",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0291",
+  "name": "DISCOVERYASIA",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=discovery-asia",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0292",
+  "name": "DISCOVERYSCIENCE",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=discovery-sci",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0293",
+  "name": "DMAX",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=dmax",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0294",
+  "name": "DREAMWORKS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=dreamworks",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0295",
+  "name": "HBO",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hbo",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0296",
+  "name": "HBOFAMILY",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hbo-family",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0297",
+  "name": "HBOHITS",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hbo-hits",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0298",
+  "name": "HBOSIGNATURE",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hbo-signature",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0299",
+  "name": "HGTV",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=hgtv",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0300",
+  "name": "HISTORY",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=history",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0301",
+  "name": "LIFETIME",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=lifetime",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0302",
+  "name": "LOVENATURE",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=lovenature",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0303",
+  "name": "MOVIEMOVIE",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=moviemovie",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0304",
+  "name": "NICKELODEON",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=nickelodeon",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0305",
+  "name": "ROCKACTION",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=rock-action",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0306",
+  "name": "ROCKEXSTREAM",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=rock-esstream",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0307",
+  "name": "ROCKENTERTAINMENT",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=rock-yule",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0308",
+  "name": "SKYSPORTSF1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=skysports-f1",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0309",
+  "name": "SKYSPORTSFOOTBALL",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=skysports-football",
+  "group": "台湾省",
+  "origin": "app"
+ },
+ {
+  "id": "app0310",
+  "name": "SKYTENNIS+",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tennis",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0311",
+  "name": "TVN",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tvn",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0312",
+  "name": "TNTSPORTS1",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=tnt-sport1",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0313",
+  "name": "ZOOMOO",
+  "url": "http://live1.aesq.top:96/xhch/gat.php?id=zoomoo",
+  "group": "国际",
+  "origin": "app"
+ },
+ {
+  "id": "app0314",
+  "name": "包青天",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=22701868",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0315",
+  "name": "编辑部的故事",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354936120",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0316",
+  "name": "炊事班的故事",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382749901",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0317",
+  "name": "炊事班的故事2",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736885",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0318",
+  "name": "炊事班的故事3",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736716",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0319",
+  "name": "大话西游",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851590",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0320",
+  "name": "大明王朝",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736879",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0321",
+  "name": "大染坊",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1353215589",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0322",
+  "name": "大时代",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354930891",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0323",
+  "name": "盗墓电影",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354930968",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0324",
+  "name": "地下交通站",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736795",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0325",
+  "name": "读心神探",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851589",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0326",
+  "name": "法证先锋",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851599",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0327",
+  "name": "封神榜",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1353426319",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0328",
+  "name": "父母爱情",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382768483",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0329",
+  "name": "港片喜剧",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1355480591",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0330",
+  "name": "功夫大片",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736902",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0331",
+  "name": "宫锁珠帘",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354926666",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0332",
+  "name": "古惑仔",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1458015189",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0333",
+  "name": "关东大先生",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1355344777",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0334",
+  "name": "国漫热播",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1353937086",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0335",
+  "name": "国内警匪",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=23402146",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0336",
+  "name": "国内喜剧",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=74613175",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0337",
+  "name": "红楼梦",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745084",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0338",
+  "name": "欢乐颂",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735624",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0339",
+  "name": "火蓝刀锋",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382737892",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0340",
+  "name": "济公游记",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1355265814",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0341",
+  "name": "纪晓岚",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354143978",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0342",
+  "name": "金婚",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736832",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0343",
+  "name": "精彩战争片",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745094",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0344",
+  "name": "经典传奇",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745184",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0345",
+  "name": "举起手来",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736877",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0346",
+  "name": "康熙王朝",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851583",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0347",
+  "name": "康熙微服私访记",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1352811698",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0348",
+  "name": "抗战神剧",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1507704566",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0349",
+  "name": "狂飙",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354790484",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0350",
+  "name": "亮剑",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1356043643",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0351",
+  "name": "鹿鼎记",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=28265277",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0352",
+  "name": "情景喜剧",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354930909",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0353",
+  "name": "情满四合院",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735541",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0354",
+  "name": "三国演义",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354936241",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0355",
+  "name": "少年包青天",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1356043677",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0356",
+  "name": "射雕英雄传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354210357",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0357",
+  "name": "神雕侠侣",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354926637",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0358",
+  "name": "神探狄仁杰1",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851575",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0359",
+  "name": "神探狄仁杰2",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382828767",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0360",
+  "name": "神医喜来乐",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382714119",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0361",
+  "name": "沈腾",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354930961",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0362",
+  "name": "施公奇案",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382736824",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0363",
+  "name": "士兵突击",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851600",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0364",
+  "name": "水浒传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1353873252",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0365",
+  "name": "隋唐英雄传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1352475619",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0366",
+  "name": "谈判专家",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735560",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0367",
+  "name": "特种兵",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1456668939",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0368",
+  "name": "天道",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735574",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0369",
+  "name": "天龙八部",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1351814644",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0370",
+  "name": "脱口秀",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354932429",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0371",
+  "name": "伪装者",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354936244",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0372",
+  "name": "我爱我家",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735557",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0373",
+  "name": "我的前半生",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382735564",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0374",
+  "name": "我的体育老师",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745169",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0375",
+  "name": "无罪推定",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354936203",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0376",
+  "name": "武林外传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1355652820",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0377",
+  "name": "西游记后传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1353392400",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0378",
+  "name": "仙剑奇侠传",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382749903",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0379",
+  "name": "小鬼当家",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745104",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0380",
+  "name": "新白娘子传奇",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354490667",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0381",
+  "name": "刑事侦缉档案",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382851585",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0382",
+  "name": "徐峥",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382737886",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0383",
+  "name": "雪豹",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1450496699",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0384",
+  "name": "雪中悍刀行",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1462996362",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0385",
+  "name": "血色浪漫",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354926676",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0386",
+  "name": "寻秦记",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382749900",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0387",
+  "name": "燕双鹰",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1352227153",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0388",
+  "name": "倚天屠龙记",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1414846486",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0389",
+  "name": "雍正王朝",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1356043620",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0390",
+  "name": "勇敢的心",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354744544",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0391",
+  "name": "宰相刘罗锅",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382745191",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0392",
+  "name": "正阳门下",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1354931580",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0393",
+  "name": "知否知否应是绿肥红瘦",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=21881901",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0394",
+  "name": "周润发",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=1382828769",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0395",
+  "name": "案发现场",
+  "url": "http://live1.aesq.top:96/xhch/yy.php?id=22089862",
+  "group": "轮播1",
+  "origin": "app"
+ },
+ {
+  "id": "app0396",
+  "name": "周星驰",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342412",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0397",
+  "name": "李连杰",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342390",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0398",
+  "name": "甄子丹",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352935",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0399",
+  "name": "刘德华",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342424",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0400",
+  "name": "雪中悍刀行",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11336592",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0401",
+  "name": "庆余年1",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352960",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0402",
+  "name": "庆余年2",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=23740156",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0403",
+  "name": "如懿传",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29465868",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0404",
+  "name": "芈月传",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352975",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0405",
+  "name": "延禧攻略",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355864",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0406",
+  "name": "与凤行",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355866",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0407",
+  "name": "柳舟记",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=23860039",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0408",
+  "name": "开端",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342397",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0409",
+  "name": "我爱男保姆",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29581262",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0410",
+  "name": "渗透",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=30080244",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0411",
+  "name": "亮剑",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=30080238",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0412",
+  "name": "雪豹",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29580970",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0413",
+  "name": "鬼吹灯之怒晴湘西",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602075",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0414",
+  "name": "鬼吹灯之龙岭迷窟",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29465863",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0415",
+  "name": "鬼吹灯之昆仑神宫",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11601957",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0416",
+  "name": "鬼吹灯之云南虫谷",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352898",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0417",
+  "name": "鬼吹灯之南海归墟",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352883",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0418",
+  "name": "少年张三丰",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355824",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0419",
+  "name": "倚天屠龙记",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342403",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0420",
+  "name": "地下交通站",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342433",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0421",
+  "name": "游击队",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352936",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0422",
+  "name": "狼毒花",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602042",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0423",
+  "name": "老农民",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29580971",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0424",
+  "name": "康熙王朝",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352940",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0425",
+  "name": "花千骨",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355839",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0426",
+  "name": "神探狄仁杰",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342425",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0427",
+  "name": "神探狄仁杰2",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342425",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0428",
+  "name": "李卫当官",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355788",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0429",
+  "name": "大宋提刑官",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=26355856",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0430",
+  "name": "宝莲灯前传",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=21059563",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0431",
+  "name": "西游记陈浩民版",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=29465859",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0432",
+  "name": "情满四合院",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342426",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0433",
+  "name": "神雕侠侣",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352964",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0434",
+  "name": "济公陈浩民版",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=23903123",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0435",
+  "name": "爱情公寓",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11336726",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0436",
+  "name": "士兵突击",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342430",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0437",
+  "name": "三国演义",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602081",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0438",
+  "name": "新三",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352944",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0439",
+  "name": "新水浒传",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342384",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0440",
+  "name": "风云雄霸天下",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=21059612",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0441",
+  "name": "雍正皇帝",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342439",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0442",
+  "name": "女神系列",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11336571",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0443",
+  "name": "经典赌片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342399",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0444",
+  "name": "帮派电影",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11336719",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0445",
+  "name": "科幻动作",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352964",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0446",
+  "name": "国产喜剧",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602044",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0447",
+  "name": "五福星",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11282233",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0448",
+  "name": "古墓系列",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352913",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0449",
+  "name": "灾难电影",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352871",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0450",
+  "name": "港片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602043",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0451",
+  "name": "灾难片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602075",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0452",
+  "name": "奇幻片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=16149609",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0453",
+  "name": "悬疑片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=16099968",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0454",
+  "name": "香港贺岁",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11601971",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0455",
+  "name": "贺岁剧场",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11602067",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0456",
+  "name": "恐怖片",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=16741179",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0457",
+  "name": "历年贺岁档",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11601986",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0458",
+  "name": "港产搞笑",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342423",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0459",
+  "name": "滇军抗战",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342388",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0460",
+  "name": "经典女神",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352909",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0461",
+  "name": "玄幻剧场",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342414",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0462",
+  "name": "联合抗日",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352910",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0463",
+  "name": "纪晓岚",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342396",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0464",
+  "name": "雍正皇帝",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11342439",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0465",
+  "name": "许冠英合集",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11601972",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0466",
+  "name": "经典港剧",
+  "url": "http://live1.aesq.top:96/xhch/huya.php?id=11352965",
+  "group": "轮播2",
+  "origin": "app"
+ },
+ {
+  "id": "app0467",
+  "name": "庆余年",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7812810",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0468",
+  "name": "鬼吹灯",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5635000",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0469",
+  "name": "和平饭店",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9650782",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0470",
+  "name": "水浒传",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=431460",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0471",
+  "name": "西游记",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3113309",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0472",
+  "name": "新三国演义",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10906963",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0473",
+  "name": "武侠经典",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=2793084",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0474",
+  "name": "武侠剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7655471",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0475",
+  "name": "喜剧电影",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10298856",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0476",
+  "name": "宋小宝",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9817729",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0477",
+  "name": "许君聪",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10419558",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0478",
+  "name": "赵本山",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9817716",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0479",
+  "name": "贾玲",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10419541",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0480",
+  "name": "陈佩斯",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9286868",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0481",
+  "name": "谭谈交通",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9704010",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0482",
+  "name": "特辑影院",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3637778",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0483",
+  "name": "吐槽大会",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9236042",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0484",
+  "name": "相声小品",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9067836",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0485",
+  "name": "雍正王朝",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=6911044",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0486",
+  "name": "香港综艺",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7919720",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0487",
+  "name": "悬疑短剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9297412",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0488",
+  "name": "爱情公寓",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4105989",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0489",
+  "name": "爱笑会议室",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9375430",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0490",
+  "name": "炊事班的故事III",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=319576",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0491",
+  "name": "港剧情景剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9548850",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0492",
+  "name": "金庸武侠",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9285904",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0493",
+  "name": "精彩短剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8475821",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0494",
+  "name": "经典港剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4290711",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0495",
+  "name": "经典拳赛",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9412138",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0496",
+  "name": "开心麻花",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10153463",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0497",
+  "name": "连续剧1",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4549169",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0498",
+  "name": "连续剧2",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7623292",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0499",
+  "name": "抗战剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=747764",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0500",
+  "name": "经典神剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=508118",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0501",
+  "name": "热剧联播",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10297898",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0502",
+  "name": "热门港剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5522351",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0503",
+  "name": "热影连连看",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9388931",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0504",
+  "name": "三国演义",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7459925",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0505",
+  "name": "邵氏影院",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4246519",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0506",
+  "name": "舌尖上的印度",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5895598",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0507",
+  "name": "辽台小品",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10074407",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0508",
+  "name": "神探狄仁杰",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5875025",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0509",
+  "name": "动漫院线",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1218414",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0510",
+  "name": "林正英",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7356023",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0511",
+  "name": "龙门镖局",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10329713",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0512",
+  "name": "港台电视剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1226741",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0513",
+  "name": "经典相声",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9273031",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0514",
+  "name": "本山快乐营",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9374865",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0515",
+  "name": "搞笑影片",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8737695",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0516",
+  "name": "海绵宝宝",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3949681",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0517",
+  "name": "华语电影",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3928",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0518",
+  "name": "华语经典",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=434971",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0519",
+  "name": "欢乐驿站",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9365077",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0520",
+  "name": "欢乐英雄转",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9374836",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0521",
+  "name": "好剧看不停",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9388938",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0522",
+  "name": "韩国RM",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=131977",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0523",
+  "name": "1起看港剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5061550",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0524",
+  "name": "1条闲木鱼",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10102281",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0525",
+  "name": "TFBOYS饭团",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9565765",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0526",
+  "name": "UP主DJC",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9429545",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0527",
+  "name": "阿尔法是只边牧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8662812",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0528",
+  "name": "爱旅行的巧克力",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9653323",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0529",
+  "name": "暴走漫画",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1275878",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0530",
+  "name": "贝爷MAX厅",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4332",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0531",
+  "name": "冰冰经典",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=74374",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0532",
+  "name": "蔡恩雨PRISCILLA",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9662853",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0533",
+  "name": "仓鼠大逃亡",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10354920",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0534",
+  "name": "草帽海贼团",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=997925",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0535",
+  "name": "草泥泥影院",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9091049",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0536",
+  "name": "超燃怀旧经典",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1174353",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0537",
+  "name": "川麻麻将大师赛",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10217975",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0538",
+  "name": "丛林工程师",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9804149",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0539",
+  "name": "大兵动画",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9516137",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0540",
+  "name": "大胡子魏",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8792763",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0541",
+  "name": "大漠叔叔",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1109218",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0542",
+  "name": "大庆在农村",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9477316",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0543",
+  "name": "大笑影院",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10329300",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0544",
+  "name": "带你领略宇宙星海",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9412981",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0545",
+  "name": "当下世界",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9389239",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0546",
+  "name": "到远方旅行",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9614588",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0547",
+  "name": "电影解说",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5067952",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0548",
+  "name": "钓鱼大锋子",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10074370",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0549",
+  "name": "动漫短剧",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=6079455",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0550",
+  "name": "动漫花园",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=426517",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0551",
+  "name": "动漫混剪",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9191006",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0552",
+  "name": "动物启示录",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9443129",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0553",
+  "name": "多多其木格",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9075374",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0554",
+  "name": "搞笑动漫配音",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9650181",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0555",
+  "name": "搞笑孟文明",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9766337",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0556",
+  "name": "古今中外犯罪录",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9171887",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0557",
+  "name": "国际吸猫协会",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8657834",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0558",
+  "name": "悍匪技术学院",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=922564",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0559",
+  "name": "救助流浪小猫咪",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=850030",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0560",
+  "name": "花町馆长",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=2295993",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0561",
+  "name": "花花与三猫",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7348194",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0562",
+  "name": "画渣花小烙",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9072066",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0563",
+  "name": "欢乐猴群",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7921708",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0564",
+  "name": "荒野建筑指南",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10226974",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0565",
+  "name": "荒野万池王",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9544576",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0566",
+  "name": "绘说篮球",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9401305",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0567",
+  "name": "纪录片之世界各地",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8834003",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0568",
+  "name": "杰克大魔王",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9729740",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0569",
+  "name": "戒喵中心",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8658212",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0570",
+  "name": "进击神乐",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=122402",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0571",
+  "name": "敬汉卿250",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=2912165",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0572",
+  "name": "开心锤锤",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9018297",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0573",
+  "name": "科学放映室",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9439712",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0574",
+  "name": "科学黑HISTORY",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9317739",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0575",
+  "name": "俩个麻瓜",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10121755",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0576",
+  "name": "亮亮猫",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4340136",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0577",
+  "name": "龙视超级笑匠",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9375450",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0578",
+  "name": "猫总白1航",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9517105",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0579",
+  "name": "美食家2",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=260322",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0580",
+  "name": "美食制作",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5727066",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0581",
+  "name": "萌宠喵来啦",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8657669",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0582",
+  "name": "梦觉教游泳",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4531679",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0583",
+  "name": "梦想改造家",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7335280",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0584",
+  "name": "迷惑住宅行为",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3431701",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0585",
+  "name": "民工小代",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9616619",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0586",
+  "name": "名侦探柯南",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1487654",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0587",
+  "name": "穆杉车话",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9602107",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0588",
+  "name": "内蒙卡秋",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9067858",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0589",
+  "name": "农村1级野钓大师",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9433591",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0590",
+  "name": "屁屁鸭家族",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9461930",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0591",
+  "name": "恰饭橘美食制作",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7974136",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0592",
+  "name": "千代语默",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9484187",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0593",
+  "name": "深夜民间故事",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10217984",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0594",
+  "name": "神剧集",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1006179",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0595",
+  "name": "神乐现场",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=20415",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0596",
+  "name": "神乐影片",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=85894",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0597",
+  "name": "世界纪录大全",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9406359",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0598",
+  "name": "世界未解之谜",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9369468",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0599",
+  "name": "是脑洞君君君",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9360149",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0600",
+  "name": "是小X同学呀",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9415020",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0601",
+  "name": "书岳钓鱼",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10100206",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0602",
+  "name": "四叶草影视",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9446117",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0603",
+  "name": "探秘者大正",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9330485",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0604",
+  "name": "童年往事",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=7256376",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0605",
+  "name": "同行渔猎笔记",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=2718202",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0606",
+  "name": "王LI差点红",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9348469",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0607",
+  "name": "王大锤",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9220456",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0608",
+  "name": "我叫孙火旺",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9770949",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0609",
+  "name": "小艾大叔看豪宅",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9314668",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0610",
+  "name": "小红在农村",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=1492444",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0611",
+  "name": "小小天才搞笑视频",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9419678",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0612",
+  "name": "血小板呐呐",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4285043",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0613",
+  "name": "亚巴拉辛巴",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=5179152",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0614",
+  "name": "燕双鹰",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=3439096",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0615",
+  "name": "养狗的1浩",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9478842",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0616",
+  "name": "野行涛哥海钓王",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9329608",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0617",
+  "name": "英大吉的奇闻档案",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9174097",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0618",
+  "name": "雍正康熙故事",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4808115",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0619",
+  "name": "游钓文龙",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=10104803",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0620",
+  "name": "游钓中国",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=791411",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0621",
+  "name": "游戏解说",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=805235",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0622",
+  "name": "渔民老海",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9272327",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0623",
+  "name": "渔农泰叔",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9348784",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0624",
+  "name": "宇宙视界",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9498354",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0625",
+  "name": "宇宙探索飞船",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9456028",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0626",
+  "name": "植物椿的房间",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9771247",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0627",
+  "name": "中2日记搞笑",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9505575",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0628",
+  "name": "重生小说合集",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=562225",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0629",
+  "name": "周六野ZOEY健身",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8912150",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0630",
+  "name": "朱1旦团队",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8768943",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0631",
+  "name": "逐梦花姐",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=4058285",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0632",
+  "name": "竹内亮导演",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=8933612",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "app0633",
+  "name": "走进柯学",
+  "url": "http://live1.aesq.top:96/xhch/douyu.php?id=9065082",
+  "group": "轮播3",
+  "origin": "app"
+ },
+ {
+  "id": "pub0000",
+  "name": "ABN China (720p)",
+  "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ },
+ {
+  "id": "pub0001",
+  "name": "Ando TV (1080p)",
+  "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ },
+ {
+  "id": "pub0002",
+  "name": "Angel TV Chinese (720p)",
+  "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ },
+ {
+  "id": "pub0003",
+  "name": "Anhui TV (1080p)",
+  "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0004",
+  "name": "Anshun Comprehensive News Channel",
+  "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0005",
+  "name": "Baicheng TV [Geo-blocked]",
+  "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0006",
+  "name": "Bread TV (720p)",
+  "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0007",
+  "name": "CCTV+ 1 (600p) [Not 24/7]",
+  "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0008",
+  "name": "CCTV+ 2 (600p) [Not 24/7]",
+  "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0009",
+  "name": "CCTV-1 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0010",
+  "name": "CCTV-2 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+  "group": "Business",
+  "origin": "public"
+ },
+ {
+  "id": "pub0011",
+  "name": "CCTV-3 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+  "group": "Entertainment",
+  "origin": "public"
+ },
+ {
+  "id": "pub0012",
+  "name": "CCTV-7 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+  "group": "Education",
+  "origin": "public"
+ },
+ {
+  "id": "pub0013",
+  "name": "CCTV-8 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+  "group": "Culture",
+  "origin": "public"
+ },
+ {
+  "id": "pub0014",
+  "name": "CCTV-8K HD (1080p)",
+  "url": "http://192.151.150.154/live/cctv8k.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0015",
+  "name": "CCTV-9 (576i)",
+  "url": "https://xykt-fix.github.io/Y77.m3u8",
+  "group": "Documentary",
+  "origin": "public"
+ },
+ {
+  "id": "pub0016",
+  "name": "CCTV-10 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+  "group": "Education",
+  "origin": "public"
+ },
+ {
+  "id": "pub0017",
+  "name": "CCTV-11 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+  "group": "Music",
+  "origin": "public"
+ },
+ {
+  "id": "pub0018",
+  "name": "CCTV-12 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0019",
+  "name": "CCTV-13 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0020",
+  "name": "CCTV-14 HD (1080p)",
+  "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+  "group": "Kids",
+  "origin": "public"
+ },
+ {
+  "id": "pub0021",
+  "name": "CCTV-15 (720p)",
+  "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+  "group": "Music",
+  "origin": "public"
+ },
+ {
+  "id": "pub0022",
+  "name": "CCTV-16 HD (1080p)",
+  "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+  "group": "Sports",
+  "origin": "public"
+ },
+ {
+  "id": "pub0023",
+  "name": "CCTV-17 HD (1080p)",
+  "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+  "group": "Education;Outdoor",
+  "origin": "public"
+ },
+ {
+  "id": "pub0024",
+  "name": "CCTV-Billiards (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+  "group": "Sports",
+  "origin": "public"
+ },
+ {
+  "id": "pub0025",
+  "name": "CCTV-Culture of Quality SD (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0026",
+  "name": "CCTV-Golf & Tennis (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+  "group": "Sports",
+  "origin": "public"
+ },
+ {
+  "id": "pub0027",
+  "name": "CCTV-Health (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0028",
+  "name": "CCTV-Nostalgia Theater (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+  "group": "Classic",
+  "origin": "public"
+ },
+ {
+  "id": "pub0029",
+  "name": "CCTV-Storm Football (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+  "group": "Sports",
+  "origin": "public"
+ },
+ {
+  "id": "pub0030",
+  "name": "CCTV-Storm Music (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+  "group": "Music",
+  "origin": "public"
+ },
+ {
+  "id": "pub0031",
+  "name": "CCTV-Storm Theater (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+  "group": "Movies",
+  "origin": "public"
+ },
+ {
+  "id": "pub0032",
+  "name": "CCTV-The First Theater (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+  "group": "Movies",
+  "origin": "public"
+ },
+ {
+  "id": "pub0033",
+  "name": "CCTV-Weapon & Technology (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+  "group": "Documentary",
+  "origin": "public"
+ },
+ {
+  "id": "pub0034",
+  "name": "CCTV-Women's Fashion SD (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0035",
+  "name": "CCTV-World Geography SD (1080p)",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
+  "group": "Education",
+  "origin": "public"
+ },
+ {
+  "id": "pub0036",
+  "name": "Chaozhou Public Channel",
+  "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0037",
+  "name": "Chifeng Comprehensive News Chanel",
+  "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0038",
+  "name": "Chuxiong News Channel [Not 24/7]",
+  "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0039",
+  "name": "Dongguan Comprehensive News Channel",
+  "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0040",
+  "name": "Guangxi Variety & Travel Channel",
+  "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+  "group": "General;Travel",
+  "origin": "public"
+ },
+ {
+  "id": "pub0041",
+  "name": "Guangzhou TV",
+  "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0042",
+  "name": "Harbin Comprehensive News Channel",
+  "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0043",
+  "name": "Harbin Movie Channel",
+  "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+  "group": "Movies",
+  "origin": "public"
+ },
+ {
+  "id": "pub0044",
+  "name": "Hebei TV (2160p)",
+  "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0045",
+  "name": "Hunan Economy Channel",
+  "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0046",
+  "name": "Hunan TV (2160p)",
+  "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0047",
+  "name": "Jilin City Channel",
+  "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0048",
+  "name": "Jilin Lifestyle Channel",
+  "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0049",
+  "name": "Jilin Movie Channel",
+  "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+  "group": "Movies",
+  "origin": "public"
+ },
+ {
+  "id": "pub0050",
+  "name": "Jilin Rural Channel",
+  "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+  "group": "Education;Lifestyle;Science",
+  "origin": "public"
+ },
+ {
+  "id": "pub0051",
+  "name": "Jingmen Comprehensive News Channel",
+  "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0052",
+  "name": "Kangba TV",
+  "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0053",
+  "name": "Lanzhou Comprehensive News Channel",
+  "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0054",
+  "name": "Lanzhou Culture & Tourism Channel",
+  "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+  "group": "Culture",
+  "origin": "public"
+ },
+ {
+  "id": "pub0055",
+  "name": "Nei Monggol TV (960p)",
+  "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0056",
+  "name": "QTV-2",
+  "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+  "group": "Lifestyle",
+  "origin": "public"
+ },
+ {
+  "id": "pub0057",
+  "name": "QTV-5",
+  "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0058",
+  "name": "Siping TV",
+  "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0059",
+  "name": "Tonghua TV (1080p)",
+  "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0060",
+  "name": "TV BRICS Chinese (1080p)",
+  "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0061",
+  "name": "VoA TV China (1080p)",
+  "url": "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0062",
+  "name": "Xinjiang TV 8",
+  "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0063",
+  "name": "Xizang TV Chinese",
+  "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0064",
+  "name": "Xizang TV Tibetan",
+  "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0065",
+  "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+  "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0066",
+  "name": "Yichang Sanxia General Channel",
+  "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0067",
+  "name": "Yichang Sanxia Travel & Life Channel",
+  "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+  "group": "Travel",
+  "origin": "public"
+ },
+ {
+  "id": "pub0068",
+  "name": "Zhejiang International Channel",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+  "group": "Undefined",
+  "origin": "public"
+ },
+ {
+  "id": "pub0069",
+  "name": "Pet Club TV (1080p)",
+  "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+  "group": "Entertainment",
+  "origin": "public"
+ },
+ {
+  "id": "pub0070",
+  "name": "Beautiful Life TV (720p)",
+  "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ },
+ {
+  "id": "pub0071",
+  "name": "CGNTV Chinese (1080p)",
+  "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ },
+ {
+  "id": "pub0072",
+  "name": "Dali TV (720p)",
+  "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0073",
+  "name": "Taiwan Indigenous TV (720p)",
+  "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+  "group": "General",
+  "origin": "public"
+ },
+ {
+  "id": "pub0074",
+  "name": "TTV News",
+  "url": "https://live.wcetv.com/hls/master-ttvnews.m3u8",
+  "group": "News",
+  "origin": "public"
+ },
+ {
+  "id": "pub0075",
+  "name": "TVBS-Asia (1080p)",
+  "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+  "group": "Entertainment",
+  "origin": "public"
+ },
+ {
+  "id": "pub0076",
+  "name": "WXTV (480p)",
+  "url": "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8",
+  "group": "Religious",
+  "origin": "public"
+ }
+]
